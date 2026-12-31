@@ -11,4 +11,4 @@ Ez a mappa a **GT Racing Companion** monorepó kiegészítő dokumentációját,
 ## Kapcsolódó linkek
 
 - **Live Demo (Web):** [gt-racing-companion-arpi4.vercel.app](https://gt-racing-companion-arpi4.vercel.app)
-<!-- - **Android APK letöltés:** [v1.0.0 release](https://github.com/Arpi4/GT-Racing-Companion/releases/tag/v1.0.0) -->
+<!--  **Android APK letöltés:** [v1.0.0 release](https://github.com/Arpi4/GT-Racing-Companion/releases/tag/v1.0.0) -->
