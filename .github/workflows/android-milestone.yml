@@ -1,0 +1,37 @@
+name: Android Milestone Evaluation
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'android/**'
+      - 'firebase/**'
+      - '.github/workflows/android-milestone.yml'
+  pull_request:
+    branches: [ main ]
+    paths:
+      - 'android/**'
+      - 'firebase/**'
+      - '.github/workflows/android-milestone.yml'
+
+defaults:
+  run:
+    working-directory: android
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+      - name: Make gradlew executable
+        run: chmod +x gradlew
+      - name: Run unit tests and assemble debug APK
+        run: ./gradlew testDebugUnitTest assembleDebug
