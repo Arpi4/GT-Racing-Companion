@@ -2,9 +2,9 @@
 
 Team, driver, event, and session management workspace across **Web (React)** and **Android (Kotlin + Jetpack Compose)**, backed by owner-scoped Firestore security rules.
 
-[![Web Demo](https://img.shields.io/badge/Live_Demo-black?style=for-the-badge)](https://gt-racing-companion-arpi.vercel.app)
-[![Android](https://img.shields.io/badge/Android-blue?style=for-the-badge)](#android-client)
-[![Architecture](https://img.shields.io/badge/Monorepo-orange?style=for-the-badge)](#repository-structure)
+[![Live Demo](https://img.shields.io/badge/LIVE-DEMO-blue)](https://gt-racing-companion-arpi4.vercel.app)
+[![Android](https://img.shields.io/badge/ANDROID-v1.0.0-green)](https://github.com/Arpi4/GT-Racing-Companion/releases/tag/v1.0.0)
+[![Monorepo](https://img.shields.io/badge/MONOREPO-ready-informational)](https://github.com/Arpi4/GT-Racing-Companion)
 
 ## Overview
 
@@ -39,7 +39,7 @@ npm start
 cd android
 ./gradlew assembleDebug
 ```
-Pre-built APK packages are published under **Releases** (when available).
+Előre fordított APK-k (`app-debug.apk`, `app-release.apk`): [v1.0.0 release](https://github.com/Arpi4/GT-Racing-Companion/releases/tag/v1.0.0)
 
 ## Author
 **Árpád Zsolt Tóth** — [github.com/Arpi4](https://github.com/Arpi4)
