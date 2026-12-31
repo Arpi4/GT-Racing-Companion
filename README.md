@@ -2,8 +2,8 @@
 
 Team, driver, event, and session management workspace across **Web (React)** and **Android (Kotlin + Jetpack Compose)**, backed by owner-scoped Firestore security rules.
 
-[![Live Demo](https://img.shields.io/badge/LIVE-DEMO-blue)](https://gt-racing-companion-arpi4.vercel.app)
-[![Android](https://img.shields.io/badge/ANDROID-v1.0.0-green)](https://github.com/Arpi4/GT-Racing-Companion/releases/tag/v1.0.0)
+[![Live Demo](https://img.shields.io/badge/LIVE-DEMO-blue)](https://gt-racing-companion-arpi.vercel.app)
+[![Android](https://img.shields.io/badge/ANDROID-green)](https://github.com/Arpi4/GT-Racing-Companion/releases/tag/v1.0.0)
 [![Monorepo](https://img.shields.io/badge/MONOREPO-ready-informational)](https://github.com/Arpi4/GT-Racing-Companion)
 
 ## Overview
