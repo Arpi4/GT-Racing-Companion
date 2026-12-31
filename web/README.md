@@ -1,87 +1,38 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/Ew36zBjj)
-# Webfejlesztési keretrendszerek — Projektmunka
+# GT Racing Companion — Web Client
 
-> **Hallgató neve:** Tóth Árpád Zsolt  
-> **Neptun kód:** CXX2OI  
-> **Projekt téma:**  GT Racing Companion — Pilóták, csapatok, versenyek és edzések kezelése  
-> **Keretrendszer:** React
+Full-stack **React** workspace for managing drivers, teams, events, and training sessions, deployed on **Vercel**.
 
----
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-blue)](https://gt-racing-companion-arpi.vercel.app)
 
-## 🚀 A projekt indítása (lokális futtatás)
+## Overview
+
+Part of the **GT Racing Companion** monorepo, providing the browser-based interface and API layer for race operations:
+
+* **Frontend & Backend:** React workspace with authentication, registration (`POST /api/auth/register`), and validation.
+* **Testing:** Automated unit and end-to-end (E2E) test suites.
+* **Deployment:** Hosted on Vercel with live demo access.
+
+## Project Structure
+
+```text
+web/
+├── src/          # React components, pages, auth/API layer
+└── docs/         # Web-specific documentation (if applicable)
+```
+
+## Quick Start
 
 ```bash
-git clone <repo-url>
-cd <projekt-mappa>
+cd web
 npm install
-npm start            # frontend + backend együtt
+npm start
+# Tests: npm test && npm run e2e
 ```
 
----
+### Demo Credentials
 
-## 🌐 Publikus URL
+* **Guest:** `guest` / `guest123`
+* **User:** `user` / `user123`
 
-> https://gt-racing-companion-arpi.vercel.app
-
----
-
-### Tesztek futtatása
-
-```bash
-npm test
-npm run e2e
-```
-
----
-
-## 📁 Projekt struktúra
-
-```
-├── docs/                    # Dokumentáció
-│   ├── SPECIFICATION.md     # Funkcionális és nem-funkcionális követelmények
-│   ├── DATAMODEL.md         # Adatmodell (entitások, kapcsolatok)
-│   ├── COMPONENTS.md        # Komponens-terv
-│   └── AI_PROMPT_LOG.md     # AI prompt napló
-├── src/                     # Forráskód
-└── .github/workflows/       # Automatikus értékelés (ne módosítsd!)
-```
-
----
-
-## 📅 Mérföldkövek
-
-| # | Tartalom | Határidő | Állapot |
-|---|----------|----------|---------|
-| 1 | Specifikáció, UI és megjelenés | 2026.03.29. 23:59 | ✅ |
-| 2 | Backend és adatok | 2026.04.26. 23:59 | ✅ |
-| 3 | Biztonság és tesztelés | 2026.05.10. 23:59 | ✅ |
-
-### Alap bejelentkezési adatok
-
-- Vendég: `guest` / `guest123`
-- Felhasználó: `user` / `user123`
-- Admin: `admin` / `admin123`
-
-### Regisztráció
-
-- A kezdőoldali oldalsávban a `Regisztráció` gombra kattintva publikus önregisztráció érhető el.
-- A backend végpont: `POST /api/auth/register` (validáció + jelszó hash).
-
-### Hogyan kérd az értékelést?
-
-1. Commitold és push-old a munkádat a `main` vagy `master` branch-re
-2. Menj a repód **Actions** fülére
-3. Válaszd a **"Mérföldkő értékelés"** workflow-t
-4. Kattints a **"Run workflow"** → válaszd ki a mérföldkövet → **"Run workflow"**
-5. Az eredmény egy **GitHub Issue**-ban jelenik meg
-
-> ⚠️ Mérföldkőnként **maximum 2 alkalommal** futtathatod az értékelést. Használd bölcsen!  
-> ⚠️ A határidőkön automatikus értékelés is fut.
-
----
-
-## ⚠️ Fontos
-
-- A `.github/workflows/` könyvtár tartalmát **ne módosítsd**!
-- A `docs/` mappába rakd a dokumentációs fájlokat.
-- Az `AI_PROMPT_LOG.md` fájlt a `docs/` mappában vezesd.
+## Author
+**Árpád Zsolt Tóth** — [github.com/Arpi4](https://github.com/Arpi4)
