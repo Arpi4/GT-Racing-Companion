@@ -32,6 +32,10 @@ npm install
 npm start
 # Tests: npm test && npm run e2e
 ```
+### Alap bejelentkezési adatok
+
+- Vendég: `guest` / `guest123`
+- Felhasználó: `user` / `user123`
 
 ### Android Client
 ```bash
