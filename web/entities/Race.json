@@ -1,0 +1,18 @@
+[
+  {
+    "id": "r1",
+    "name": "GT Sprint Cup - Round 1",
+    "date": "2026-04-12T12:00:00Z",
+    "trackId": "tr1",
+    "teamIds": ["t1", "t2"],
+    "status": "scheduled"
+  },
+  {
+    "id": "r2",
+    "name": "GT Endurance Challenge",
+    "date": "2026-05-03T10:00:00Z",
+    "trackId": "tr2",
+    "teamIds": ["t1"],
+    "status": "scheduled"
+  }
+]

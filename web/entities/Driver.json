@@ -1,0 +1,26 @@
+[
+  {
+    "id": "d1",
+    "fullName": "Adam Kovacs",
+    "nationality": "Hungarian",
+    "age": 24,
+    "teamId": "t1",
+    "carNumber": 17
+  },
+  {
+    "id": "d2",
+    "fullName": "Luca Bianchi",
+    "nationality": "Italian",
+    "age": 29,
+    "teamId": "t2",
+    "carNumber": 9
+  },
+  {
+    "id": "d3",
+    "fullName": "Maximilian Bauer",
+    "nationality": "German",
+    "age": 27,
+    "teamId": "t1",
+    "carNumber": 33
+  }
+]

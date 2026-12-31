@@ -1,0 +1,16 @@
+[
+  {
+    "id": "tr1",
+    "name": "Hungaroring",
+    "location": "Mogyorod, Hungary",
+    "lengthKm": 4.381,
+    "lapRecord": "1:16.627"
+  },
+  {
+    "id": "tr2",
+    "name": "Monza",
+    "location": "Monza, Italy",
+    "lengthKm": 5.793,
+    "lapRecord": "1:21.046"
+  }
+]

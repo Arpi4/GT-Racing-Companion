@@ -1,0 +1,16 @@
+[
+  {
+    "id": "t1",
+    "name": "Falcon GT",
+    "manufacturer": "Porsche",
+    "baseCountry": "Hungary",
+    "principal": "Gabor Nemet"
+  },
+  {
+    "id": "t2",
+    "name": "Apex Racing",
+    "manufacturer": "BMW",
+    "baseCountry": "Italy",
+    "principal": "Marco Rossi"
+  }
+]

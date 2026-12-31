@@ -1,0 +1,20 @@
+[
+  {
+    "id": "log1",
+    "driverId": "d1",
+    "trackId": "tr1",
+    "sessionDate": "2026-03-20T16:00:00Z",
+    "lapsCompleted": 42,
+    "bestLapTime": "1:48.442",
+    "notes": "Stable pace, slight oversteer in sector 2."
+  },
+  {
+    "id": "log2",
+    "driverId": "d2",
+    "trackId": "tr2",
+    "sessionDate": "2026-03-21T17:30:00Z",
+    "lapsCompleted": 35,
+    "bestLapTime": "1:51.009",
+    "notes": "Improved braking consistency."
+  }
+]
